@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReturnWise Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0B1415;
+      color: #E7F2F0;
+      margin: 0;
+      padding: 32px 20px;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #122022;
+      border-radius: 20px;
+      padding: 32px;
+      border: 1px solid #284042;
+    }
+    h1 { color: #4FD8C9; margin-top: 0; }
+    h2 { color: #B2F5EC; margin-top: 28px; }
+    p, li { color: #C6D9D6; }
+    .meta { color: #9CB5B2; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ReturnWise Privacy Policy</h1>
+    <p class="meta">Effective date: December 20, 2026 • Version 2.0.1 • Package: <code>com.returnwise.app</code></p>
+
+    <p>ReturnWise is designed to be <strong>local-first and private by architecture</strong>. We do not operate developer servers that store your receipts, invoices, purchase history, or personal deadlines.</p>
+
+    <h2>1. Data Stored on Your Device</h2>
+    <p>All items, dates, notes, serial numbers, and attached receipt images or PDFs you add to ReturnWise are stored locally inside the app's private storage on your Android device (Room database and internal app files).</p>
+
+    <h2>2. On-Device OCR &amp; Scanning</h2>
+    <p>Text recognition for images, camera scans, and PDF invoices runs locally on your device using Google Play Services ML Kit. Your receipts are not uploaded to ReturnWise servers.</p>
+
+    <h2>3. Permissions We Use</h2>
+    <ul>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional, used solely to deliver local deadline reminders and the optional weekly Sunday digest.</li>
+      <li><strong>Calendar (<code>READ_CALENDAR</code> / <code>WRITE_CALENDAR</code>):</strong> Optional and disabled by default. Requested only if you toggle on Two-Way Calendar Sync to mirror your active deadlines as all-day events inside your own device calendar.</li>
+      <li><strong>Biometric / Device Lock:</strong> Handled strictly by Android's system <code>BiometricPrompt</code>; ReturnWise never accesses biometric templates or PINs.</li>
+      <li><strong>No SMS, Call Log, Camera, or Contact Access:</strong> ReturnWise does not request <code>READ_SMS</code>, <code>READ_CALL_LOG</code>, <code>CAMERA</code>, or contacts permissions (scanning uses Google Play Services ML Kit UI).</li>
+    </ul>
+
+    <h2>4. Optional User-Initiated Backups &amp; Exports</h2>
+    <ul>
+      <li><strong>Local Backups, CSV, ZIP &amp; Claim PDFs:</strong> Created on your device and saved or shared only where you explicitly choose via Android's system file picker or share sheet.</li>
+      <li><strong>Optional Google Drive Backup &amp; Invoice Inbox:</strong> Encrypted backups use the non-restricted <code>drive.appdata</code> scope (AES-256-GCM encrypted before upload). The optional “Invoice Inbox” Gmail bridge watches only a folder you create (<code>ReturnWise Inbox</code>) via the non-restricted <code>drive.file</code> scope — ReturnWise never requests <code>gmail.readonly</code>.</li>
+      <li><strong>Optional WebDAV / Nextcloud &amp; Household Shared Vaults (<code>.rwfamily</code>):</strong> Backups and shared family bundles are encrypted client-side with AES-256-GCM using your passphrase. ReturnWise never stores your WebDAV password or encryption passphrase.</li>
+    </ul>
+
+    <h2>5. Purchases &amp; Billing</h2>
+    <p>Optional Pro upgrades (annual subscription or one-time lifetime unlock) are processed entirely by Google Play Billing. ReturnWise does not collect or store payment card information.</p>
+
+    <h2>6. Data Deletion</h2>
+    <p>You can delete any item (and its attached files) inside the app at any time, clear all app data in Android Settings, or uninstall ReturnWise to permanently remove local data.</p>
+
+    <h2>7. Third-Party Services</h2>
+    <p>Google Play Services (ML Kit, Google Play Billing, and optional Google Drive authorization) operate under Google's Privacy Policy (<a href="https://policies.google.com/privacy" style="color:#4FD8C9;">policies.google.com/privacy</a>).</p>
+
+    <h2>8. Contact</h2>
+    <p>For privacy questions or support, email <a href="mailto:antony2009@gmail.com" style="color:#4FD8C9;">antony2009@gmail.com</a>.</p>
+    <p class="meta" style="margin-top:24px;"><a href="../" style="color:#4FD8C9;text-decoration:none;">&larr; OptimisedDevTools Legal Hub</a></p>
+  </main>
+</body>
+</html>
